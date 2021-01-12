@@ -23,6 +23,11 @@ A4:
 A5:
 ![Start window](https://github.com/rinatGrinberg/Ex3-python/blob/main/pythonProject1/pictures%20for%20wiki/A5.PNG?raw=true)
 
+You can also load graphs that include huge amount of vertices and edges:
+
+![Start window](https://github.com/rinatGrinberg/Ex3-python/blob/main/pythonProject1/pictures%20for%20wiki/G_10_80_1.PNG?raw=true)
+This graph conatins 10 nodes and 80 edges. 
+
 
 
 
