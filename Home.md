@@ -5,5 +5,29 @@ In addition, the project contains using 'networkx' to compare our results in dif
 
 Here you can built your graph or load file that contains Proper structure for charging.
 for example:
-
+A0:
 ![Start window](https://github.com/rinatGrinberg/Ex3-python/blob/main/pythonProject1/pictures%20for%20wiki/A0.PNG?raw=true)
+
+A1:
+![Start window](https://github.com/rinatGrinberg/Ex3-python/blob/main/pythonProject1/pictures%20for%20wiki/A1.PNG?raw=true)
+
+A2:
+![Start window](https://github.com/rinatGrinberg/Ex3-python/blob/main/pythonProject1/pictures%20for%20wiki/A2.PNG?raw=true)
+
+A3:
+![Start window](https://github.com/rinatGrinberg/Ex3-python/blob/main/pythonProject1/pictures%20for%20wiki/A3.PNG?raw=true)
+
+A4:
+![Start window](https://github.com/rinatGrinberg/Ex3-python/blob/main/pythonProject1/pictures%20for%20wiki/A4.PNG?raw=true)
+
+A5:
+![Start window](https://github.com/rinatGrinberg/Ex3-python/blob/main/pythonProject1/pictures%20for%20wiki/A5.PNG?raw=true)
+
+
+
+
+
+
+
+
+
