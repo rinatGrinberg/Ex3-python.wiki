@@ -43,8 +43,11 @@ This graph conatins 10 nodes and 80 edges:
 
 the third part of this project is comparing the results of functions 'connected_components()' and 'connected_component()' between our code to the networkx. 
 The resuls were calculated in nanosecond and were printed in each test.
-Table with all the results:
-![Start window](https://github.com/rinatGrinberg/Ex3-python/blob/main/pythonProject1/pictures%20for%20wiki/table.PNG?raw=true)
+*Table with all the results:*
+
+![Start window](https://github.com/rinatGrinberg/Ex3-python/blob/main/pythonProject1/pictures%20for%20wiki/Table.PNG?raw=true)
+
+*These graphs present the results visually*
 
 ![Start window](https://github.com/rinatGrinberg/Ex3-python/blob/main/pythonProject1/pictures%20for%20wiki/Grap1.PNG?raw=true)
 
