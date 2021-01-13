@@ -3,6 +3,15 @@
 ### This project includes classes and algorithems that were developed in order to implement complex graphs.
 In addition, the project contains using 'networkx' to compare our results in different functions like 'connected_components()'.
 
+# For calculate Shortest_path we used Dijkstra's algorithem.
+this algorithem allows to calculate the cost for shortest path between 2 nodes(src, dest).
+More over, it returns a list that contains the shortest  path from the first node to the destination.
+ 
+# For Strongly Connected Component(SCC)we used DFS's algorithem.
+this algorithem allows to calculate all Strongly Connected Component in the graph. 
+In addition, you can calculate Strongly Connected Component for each node. 👍 
+
+
 
 Here you can built your graph or load file that contains Proper structure for charging.
 for example:
